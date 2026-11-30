@@ -1089,22 +1089,6 @@
    "solvency_hazard": 0.0252
   },
   "Hewlett Packard Enterprise": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.24,
-     "TAM": 0.24,
-     "moat-.15": 0.24,
-     "margin": 0.28500000000000003,
-     "rate+input": 0.24
-    },
-    "worst": 0.28500000000000003,
-    "tier": "2  ownable, watch"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "Arista Networks": {
@@ -1127,22 +1111,6 @@
    "solvency_hazard": 0.0252
   },
   "Western Digital": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.27,
-     "TAM": 0.27,
-     "moat-.15": 0.27,
-     "margin": 0.31499999999999995,
-     "rate+input": 0.27
-    },
-    "worst": 0.31499999999999995,
-    "tier": "2  ownable, watch"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "Seagate Technology": {
@@ -2457,22 +2425,6 @@
    "solvency_hazard": 0.0252
   },
   "Marqeta": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.6762503292410714,
-     "TAM": 0.7025,
-     "moat-.15": 0.6762503292410714,
-     "margin": 0.7212503292410714,
-     "rate+input": 0.6762503292410714
-    },
-    "worst": 0.7212503292410714,
-    "tier": "3  gated / fragile"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "Lam Research": {
@@ -2948,6 +2900,220 @@
     "option": "Low",
     "anchor": "Low"
    },
+   "solvency_hazard": 0.0252
+  },
+  "Nvidia supplier / Vishay": {
+   "solvency_hazard": 0.0252
+  },
+  "NXP Semiconductors": {
+   "solvency_hazard": 0.0252
+  },
+  "Analog Devices": {
+   "solvency_hazard": 0.0252
+  },
+  "Microchip Technology": {
+   "solvency_hazard": 0.0252
+  },
+  "ON Semiconductor": {
+   "solvency_hazard": 0.0252
+  },
+  "GlobalFoundries": {
+   "solvency_hazard": 0.0252
+  },
+  "Entegris": {
+   "solvency_hazard": 0.0252
+  },
+  "MKS Instruments": {
+   "solvency_hazard": 0.0252
+  },
+  "Axcelis Technologies": {
+   "solvency_hazard": 0.0252
+  },
+  "Photronics": {
+   "solvency_hazard": 0.0252
+  },
+  "FormFactor": {
+   "solvency_hazard": 0.0252
+  },
+  "Cohu": {
+   "solvency_hazard": 0.0252
+  },
+  "Aehr Test Systems": {
+   "solvency_hazard": 0.0252
+  },
+  "Allegro MicroSystems": {
+   "solvency_hazard": 0.0252
+  },
+  "Lattice Semiconductor": {
+   "solvency_hazard": 0.0252
+  },
+  "Power Integrations": {
+   "solvency_hazard": 0.0252
+  },
+  "Diodes Incorporated": {
+   "solvency_hazard": 0.0252
+  },
+  "Qorvo": {
+   "solvency_hazard": 0.0252
+  },
+  "Skyworks Solutions": {
+   "solvency_hazard": 0.0252
+  },
+  "Cirrus Logic": {
+   "solvency_hazard": 0.0252
+  },
+  "Synaptics": {
+   "solvency_hazard": 0.0252
+  },
+  "Ambarella": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.6747180428571428,
+     "TAM": 0.700352325,
+     "moat-.15": 0.6747180428571428,
+     "margin": 0.7197180428571428,
+     "rate+input": 0.6747180428571428
+    },
+    "worst": 0.7197180428571428,
+    "tier": "3  gated / fragile"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "Synopsys": {
+   "solvency_hazard": 0.0252
+  },
+  "Cadence Design Systems": {
+   "solvency_hazard": 0.0252
+  },
+  "ServiceNow peer / Pegasystems": {
+   "solvency_hazard": 0.0252
+  },
+  "Twilio": {
+   "solvency_hazard": 0.0252
+  },
+  "Okta": {
+   "solvency_hazard": 0.0252
+  },
+  "Fortinet": {
+   "solvency_hazard": 0.0252
+  },
+  "Palo Alto Networks": {
+   "solvency_hazard": 0.0252
+  },
+  "Tenable Holdings": {
+   "solvency_hazard": 0.0252
+  },
+  "Qualys": {
+   "solvency_hazard": 0.0252
+  },
+  "Salesforce": {
+   "solvency_hazard": 0.0252
+  },
+  "Adobe": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.22267993197278915,
+     "TAM": 0.2356666666666667,
+     "moat-.15": 0.22267993197278915,
+     "margin": 0.26767993197278916,
+     "rate+input": 0.22267993197278915
+    },
+    "worst": 0.26767993197278916,
+    "tier": "2  ownable, watch"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "Nvidia cloud / Akamai": {
+   "solvency_hazard": 0.0252
+  },
+  "Equinix": {
+   "solvency_hazard": 0.0252
+  },
+  "Digital Realty Trust": {
+   "solvency_hazard": 0.0252
+  },
+  "Iron Mountain": {
+   "solvency_hazard": 0.0252
+  },
+  "Eaton": {
+   "solvency_hazard": 0.0252
+  },
+  "Quanta Services": {
+   "solvency_hazard": 0.0252
+  },
+  "GE Vernova": {
+   "solvency_hazard": 0.0252
+  },
+  "Constellation Energy": {
+   "solvency_hazard": 0.0252
+  },
+  "Vistra": {
+   "solvency_hazard": 0.0252
+  },
+  "NRG Energy": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.20476097959183676,
+     "TAM": 0.20500000000000002,
+     "moat-.15": 0.20476097959183676,
+     "margin": 0.24976097959183674,
+     "rate+input": 0.20476097959183676
+    },
+    "worst": 0.24976097959183674,
+    "tier": "2  ownable, watch"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "Oklo": {
+   "solvency_hazard": 0.0252
+  },
+  "Powell Industries": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.31310083333333333,
+     "TAM": 0.31666666666666665,
+     "moat-.15": 0.31310083333333333,
+     "margin": 0.3581008333333333,
+     "rate+input": 0.31310083333333333
+    },
+    "worst": 0.3581008333333333,
+    "tier": "2  ownable, watch"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "nVent Electric": {
+   "solvency_hazard": 0.0252
+  },
+  "Modine peer / SPX": {
+   "solvency_hazard": 0.0252
+  },
+  "Jacobs Solutions": {
+   "solvency_hazard": 0.0252
+  },
+  "MongoDB peer / Pure Storage": {
+   "solvency_hazard": 0.0252
+  },
+  "UiPath": {
    "solvency_hazard": 0.0252
   },
   "ARKK (ARK Innovation)": {
