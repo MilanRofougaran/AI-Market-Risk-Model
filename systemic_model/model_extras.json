@@ -1393,22 +1393,6 @@
    "solvency_hazard": 0.0252
   },
   "Amphenol": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.4436466986794718,
-     "TAM": 0.46529411764705886,
-     "moat-.15": 0.4436466986794718,
-     "margin": 0.48864669867947175,
-     "rate+input": 0.4436466986794718
-    },
-    "worst": 0.48864669867947175,
-    "tier": "3  gated / fragile"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "Bloom Energy": {
@@ -2951,6 +2935,22 @@
    "solvency_hazard": 0.0252
   },
   "Powell Industries": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.31577055555555555,
+     "TAM": 0.3194444444444444,
+     "moat-.15": 0.31577055555555555,
+     "margin": 0.3607705555555556,
+     "rate+input": 0.31577055555555555
+    },
+    "worst": 0.3607705555555556,
+    "tier": "2  ownable, watch"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
    "solvency_hazard": 0.0252
   },
   "ARKK (ARK Innovation)": {
