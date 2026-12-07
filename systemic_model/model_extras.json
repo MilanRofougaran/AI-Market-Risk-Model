@@ -1393,22 +1393,6 @@
    "solvency_hazard": 0.0252
   },
   "Amphenol": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.4477237094837935,
-     "TAM": 0.4697058823529412,
-     "moat-.15": 0.4477237094837935,
-     "margin": 0.4927237094837935,
-     "rate+input": 0.4477237094837935
-    },
-    "worst": 0.4927237094837935,
-    "tier": "3  gated / fragile"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "Bloom Energy": {
@@ -2780,22 +2764,6 @@
    "solvency_hazard": 0.0252
   },
   "Nutanix": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.42991039285714283,
-     "TAM": 0.4505625,
-     "moat-.15": 0.42991039285714283,
-     "margin": 0.47491039285714287,
-     "rate+input": 0.42991039285714283
-    },
-    "worst": 0.47491039285714287,
-    "tier": "3  gated / fragile"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "Workday": {
@@ -2951,6 +2919,204 @@
    "solvency_hazard": 0.0252
   },
   "Powell Industries": {
+   "solvency_hazard": 0.0252
+  },
+  "Nvidia supplier / Vistra": {
+   "solvency_hazard": 0.0252
+  },
+  "Constellation Energy": {
+   "solvency_hazard": 0.0252
+  },
+  "GE Vernova": {
+   "solvency_hazard": 0.0252
+  },
+  "Eaton": {
+   "solvency_hazard": 0.0252
+  },
+  "Quanta Services": {
+   "solvency_hazard": 0.0252
+  },
+  "Emerson Electric": {
+   "solvency_hazard": 0.0252
+  },
+  "Johnson Controls": {
+   "solvency_hazard": 0.0252
+  },
+  "Trane Technologies": {
+   "solvency_hazard": 0.0252
+  },
+  "nVent Electric": {
+   "solvency_hazard": 0.0252
+  },
+  "Schneider Electric peer / Hubbell": {
+   "solvency_hazard": 0.0252
+  },
+  "Entergy": {
+   "solvency_hazard": 0.0252
+  },
+  "Dominion Energy": {
+   "solvency_hazard": 0.0252
+  },
+  "Southern Company": {
+   "solvency_hazard": 0.0252
+  },
+  "Oklo": {
+   "solvency_hazard": 0.0252
+  },
+  "GE Aerospace peer / BWX Technologies": {
+   "solvency_hazard": 0.0252
+  },
+  "Digital Realty Trust": {
+   "solvency_hazard": 0.0252
+  },
+  "Equinix": {
+   "solvency_hazard": 0.0252
+  },
+  "Iron Mountain": {
+   "solvency_hazard": 0.0252
+  },
+  "American Tower": {
+   "solvency_hazard": 0.0252
+  },
+  "Synopsys": {
+   "solvency_hazard": 0.0252
+  },
+  "Cadence Design Systems": {
+   "solvency_hazard": 0.0252
+  },
+  "Microchip Technology": {
+   "solvency_hazard": 0.0252
+  },
+  "Analog Devices": {
+   "solvency_hazard": 0.0252
+  },
+  "ON Semiconductor": {
+   "solvency_hazard": 0.0252
+  },
+  "NXP Semiconductors": {
+   "solvency_hazard": 0.0252
+  },
+  "Entegris": {
+   "solvency_hazard": 0.0252
+  },
+  "MKS Instruments": {
+   "solvency_hazard": 0.0252
+  },
+  "Advanced Energy Industries": {
+   "solvency_hazard": 0.0252
+  },
+  "Axcelis Technologies": {
+   "solvency_hazard": 0.0252
+  },
+  "FormFactor": {
+   "solvency_hazard": 0.0252
+  },
+  "Cohu": {
+   "solvency_hazard": 0.0252
+  },
+  "Photronics": {
+   "solvency_hazard": 0.0252
+  },
+  "Ultra Clean Holdings": {
+   "solvency_hazard": 0.0252
+  },
+  "ServiceNow peer / Pegasystems": {
+   "solvency_hazard": 0.0252
+  },
+  "Palo Alto Networks": {
+   "solvency_hazard": 0.0252
+  },
+  "Fortinet": {
+   "solvency_hazard": 0.0252
+  },
+  "Okta": {
+   "solvency_hazard": 0.0252
+  },
+  "Twilio": {
+   "solvency_hazard": 0.0252
+  },
+  "Salesforce": {
+   "solvency_hazard": 0.0252
+  },
+  "SAP": {
+   "solvency_hazard": 0.0252
+  },
+  "Microsoft peer / Pure Storage": {
+   "solvency_hazard": 0.0252
+  },
+  "NetApp": {
+   "solvency_hazard": 0.0252
+  },
+  "Hewlett Packard Enterprise": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.24,
+     "TAM": 0.24,
+     "moat-.15": 0.24,
+     "margin": 0.28500000000000003,
+     "rate+input": 0.24
+    },
+    "worst": 0.28500000000000003,
+    "tier": "2  ownable, watch"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "Lenovo peer / Western Digital": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.27,
+     "TAM": 0.27,
+     "moat-.15": 0.27,
+     "margin": 0.31499999999999995,
+     "rate+input": 0.27
+    },
+    "worst": 0.31499999999999995,
+    "tier": "2  ownable, watch"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "CommScope": {
+   "solvency_hazard": 0.0252
+  },
+  "Comfort peer / Modine Manufacturing": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.45548274489795915,
+     "TAM": 0.4791501734693877,
+     "moat-.15": 0.45548274489795915,
+     "margin": 0.5004827448979592,
+     "rate+input": 0.45548274489795915
+    },
+    "worst": 0.5004827448979592,
+    "tier": "3  gated / fragile"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "AAON": {
+   "solvency_hazard": 0.0252
+  },
+  "Generac Holdings": {
+   "solvency_hazard": 0.0252
+  },
+  "Rockwell Automation": {
+   "solvency_hazard": 0.0252
+  },
+  "Arcadium peer / Oklo peer / Nano Nuclear": {
    "solvency_hazard": 0.0252
   },
   "ARKK (ARK Innovation)": {

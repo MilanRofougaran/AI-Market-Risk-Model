@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-07",
  "since": "2008",
  "n_names": 25,
  "n_episodes": 176,
@@ -25,11 +25,11 @@
   "36": 157
  },
  "predicted": {
-  "6": 0.068,
-  "12": 0.219,
-  "18": 0.318,
-  "24": 0.382,
-  "36": 0.465
+  "6": 0.067,
+  "12": 0.217,
+  "18": 0.316,
+  "24": 0.38,
+  "36": 0.464
  },
  "names": [
   "NVIDIA",
@@ -132,16 +132,16 @@
    "censored": false
   },
   {
+   "name": "Oracle",
+   "depth": 0.703,
+   "recovery_months": null,
+   "censored": true
+  },
+  {
    "name": "Applied Optoelectronics",
    "depth": 0.694,
    "recovery_months": 23.9,
    "censored": false
-  },
-  {
-   "name": "Oracle",
-   "depth": 0.692,
-   "recovery_months": null,
-   "censored": true
   },
   {
    "name": "Marvell",
