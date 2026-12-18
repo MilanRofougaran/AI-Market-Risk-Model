@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "metric": "reward_vs_SP",
  "pool_cap": 125,
  "view_cap": 50,
@@ -9,7 +9,7 @@
   {
    "name": "Nebius Group",
    "rank": 1,
-   "vs_sp": 9.711,
+   "vs_sp": 9.6967,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -18,7 +18,7 @@
   {
    "name": "NVIDIA",
    "rank": 2,
-   "vs_sp": 6.868,
+   "vs_sp": 6.8777,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -27,7 +27,7 @@
   {
    "name": "IREN Limited",
    "rank": 3,
-   "vs_sp": 5.8892,
+   "vs_sp": 5.8805,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -36,7 +36,7 @@
   {
    "name": "Palantir",
    "rank": 4,
-   "vs_sp": 4.3479,
+   "vs_sp": 4.3425,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -45,7 +45,7 @@
   {
    "name": "DRAM (Roundhill Memory)",
    "rank": 5,
-   "vs_sp": 4.1385,
+   "vs_sp": 4.1388,
    "kind": "ETF",
    "pinned": false,
    "top50": true,
@@ -54,7 +54,7 @@
   {
    "name": "Micron",
    "rank": 6,
-   "vs_sp": 4.1218,
+   "vs_sp": 4.1166,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -63,7 +63,7 @@
   {
    "name": "Credo Technology",
    "rank": 7,
-   "vs_sp": 3.8344,
+   "vs_sp": 3.8274,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -72,7 +72,7 @@
   {
    "name": "CHAT (Roundhill GenAI)",
    "rank": 8,
-   "vs_sp": 3.526,
+   "vs_sp": 3.5245,
    "kind": "ETF",
    "pinned": false,
    "top50": true,
@@ -81,7 +81,7 @@
   {
    "name": "TeraWulf",
    "rank": 9,
-   "vs_sp": 3.4292,
+   "vs_sp": 3.4213,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -90,7 +90,16 @@
   {
    "name": "Marvell",
    "rank": 10,
-   "vs_sp": 3.3767,
+   "vs_sp": 3.3756,
+   "kind": "stock",
+   "pinned": false,
+   "top50": true,
+   "first_seen": "2026-06-12"
+  },
+  {
+   "name": "AMD",
+   "rank": 11,
+   "vs_sp": 3.2418,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -98,18 +107,9 @@
   },
   {
    "name": "SMH (VanEck Semis)",
-   "rank": 11,
-   "vs_sp": 3.2436,
-   "kind": "ETF",
-   "pinned": false,
-   "top50": true,
-   "first_seen": "2026-06-12"
-  },
-  {
-   "name": "AMD",
    "rank": 12,
-   "vs_sp": 3.2424,
-   "kind": "stock",
+   "vs_sp": 3.2415,
+   "kind": "ETF",
    "pinned": false,
    "top50": true,
    "first_seen": "2026-06-12"
@@ -117,7 +117,7 @@
   {
    "name": "Reddit",
    "rank": 13,
-   "vs_sp": 3.0428,
+   "vs_sp": 3.04,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -126,7 +126,7 @@
   {
    "name": "SOXX (iShares Semis)",
    "rank": 14,
-   "vs_sp": 3.0251,
+   "vs_sp": 3.0282,
    "kind": "ETF",
    "pinned": false,
    "top50": true,
@@ -135,7 +135,7 @@
   {
    "name": "AIQ (Global X AI)",
    "rank": 15,
-   "vs_sp": 2.8258,
+   "vs_sp": 2.8248,
    "kind": "ETF",
    "pinned": false,
    "top50": true,
@@ -144,7 +144,7 @@
   {
    "name": "SoundHound AI",
    "rank": 16,
-   "vs_sp": 2.7913,
+   "vs_sp": 2.7882,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -153,7 +153,7 @@
   {
    "name": "Astera Labs",
    "rank": 17,
-   "vs_sp": 2.6486,
+   "vs_sp": 2.6455,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -162,7 +162,7 @@
   {
    "name": "ARM",
    "rank": 18,
-   "vs_sp": 2.6431,
+   "vs_sp": 2.6398,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -171,7 +171,7 @@
   {
    "name": "Taiwan Semiconductor",
    "rank": 19,
-   "vs_sp": 2.6051,
+   "vs_sp": 2.6037,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -180,7 +180,7 @@
   {
    "name": "Applied Digital",
    "rank": 20,
-   "vs_sp": 2.5136,
+   "vs_sp": 2.5087,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -189,7 +189,7 @@
   {
    "name": "Credo peer / Lightwave Logic",
    "rank": 21,
-   "vs_sp": 2.4066,
+   "vs_sp": 2.4028,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -198,7 +198,7 @@
   {
    "name": "Uranium Energy",
    "rank": 22,
-   "vs_sp": 2.373,
+   "vs_sp": 2.3718,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -207,7 +207,7 @@
   {
    "name": "Broadcom",
    "rank": 23,
-   "vs_sp": 2.3698,
+   "vs_sp": 2.3666,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -216,7 +216,7 @@
   {
    "name": "Innodata",
    "rank": 24,
-   "vs_sp": 2.2872,
+   "vs_sp": 2.2829,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -225,7 +225,7 @@
   {
    "name": "ARKK (ARK Innovation)",
    "rank": 25,
-   "vs_sp": 2.2777,
+   "vs_sp": 2.2726,
    "kind": "ETF",
    "pinned": false,
    "top50": true,
@@ -234,7 +234,7 @@
   {
    "name": "Super Micro Computer",
    "rank": 26,
-   "vs_sp": 2.2596,
+   "vs_sp": 2.2571,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -243,7 +243,7 @@
   {
    "name": "Core Scientific",
    "rank": 27,
-   "vs_sp": 2.2544,
+   "vs_sp": 2.2508,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -252,7 +252,7 @@
   {
    "name": "ACM Research",
    "rank": 28,
-   "vs_sp": 2.2442,
+   "vs_sp": 2.2428,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -261,7 +261,7 @@
   {
    "name": "Oracle",
    "rank": 29,
-   "vs_sp": 2.2037,
+   "vs_sp": 2.2011,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -270,7 +270,7 @@
   {
    "name": "Hut 8",
    "rank": 30,
-   "vs_sp": 2.1892,
+   "vs_sp": 2.1842,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -279,7 +279,7 @@
   {
    "name": "Cipher Mining",
    "rank": 31,
-   "vs_sp": 2.1736,
+   "vs_sp": 2.1702,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -288,7 +288,7 @@
   {
    "name": "Wolfspeed peer / Aeva",
    "rank": 32,
-   "vs_sp": 2.145,
+   "vs_sp": 2.1396,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -297,7 +297,7 @@
   {
    "name": "Rigetti Computing",
    "rank": 33,
-   "vs_sp": 2.1376,
+   "vs_sp": 2.134,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -306,7 +306,7 @@
   {
    "name": "Lenovo peer / Western Digital",
    "rank": 34,
-   "vs_sp": 2.0717,
+   "vs_sp": 2.071,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -315,7 +315,7 @@
   {
    "name": "CoreWeave",
    "rank": 35,
-   "vs_sp": 2.0415,
+   "vs_sp": 2.0379,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -324,7 +324,7 @@
   {
    "name": "CyberArk",
    "rank": 36,
-   "vs_sp": 2.0208,
+   "vs_sp": 2.0173,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -333,7 +333,7 @@
   {
    "name": "Klaviyo",
    "rank": 37,
-   "vs_sp": 1.9947,
+   "vs_sp": 1.9903,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -342,7 +342,7 @@
   {
    "name": "Dell Technologies",
    "rank": 38,
-   "vs_sp": 1.9393,
+   "vs_sp": 1.9388,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -351,7 +351,7 @@
   {
    "name": "Samsara",
    "rank": 39,
-   "vs_sp": 1.908,
+   "vs_sp": 1.906,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -360,7 +360,7 @@
   {
    "name": "QTUM (Defiance Quantum)",
    "rank": 40,
-   "vs_sp": 1.9059,
+   "vs_sp": 1.9028,
    "kind": "ETF",
    "pinned": false,
    "top50": true,
@@ -369,7 +369,7 @@
   {
    "name": "Nvidia peer / Alphawave",
    "rank": 41,
-   "vs_sp": 1.8962,
+   "vs_sp": 1.894,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -378,7 +378,7 @@
   {
    "name": "Camtek",
    "rank": 42,
-   "vs_sp": 1.8821,
+   "vs_sp": 1.8802,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -387,7 +387,7 @@
   {
    "name": "Rubrik",
    "rank": 43,
-   "vs_sp": 1.8635,
+   "vs_sp": 1.8594,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -396,7 +396,7 @@
   {
    "name": "Bloom Energy",
    "rank": 44,
-   "vs_sp": 1.8533,
+   "vs_sp": 1.8511,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -405,7 +405,7 @@
   {
    "name": "NuScale Power",
    "rank": 45,
-   "vs_sp": 1.8397,
+   "vs_sp": 1.8368,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -414,7 +414,7 @@
   {
    "name": "Rocket Lab",
    "rank": 46,
-   "vs_sp": 1.8353,
+   "vs_sp": 1.8318,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -423,7 +423,7 @@
   {
    "name": "D-Wave Quantum",
    "rank": 47,
-   "vs_sp": 1.8307,
+   "vs_sp": 1.8268,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -432,7 +432,7 @@
   {
    "name": "Tempus AI",
    "rank": 48,
-   "vs_sp": 1.8259,
+   "vs_sp": 1.8228,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -441,7 +441,7 @@
   {
    "name": "monday.com",
    "rank": 49,
-   "vs_sp": 1.8226,
+   "vs_sp": 1.82,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -450,7 +450,7 @@
   {
    "name": "Western Digital peer / Sandisk",
    "rank": 50,
-   "vs_sp": 1.8181,
+   "vs_sp": 1.8164,
    "kind": "stock",
    "pinned": false,
    "top50": true,
@@ -459,7 +459,7 @@
   {
    "name": "NUKE (Nuclear/Uranium)",
    "rank": 51,
-   "vs_sp": 1.8095,
+   "vs_sp": 1.8054,
    "kind": "ETF",
    "pinned": false,
    "top50": false,
@@ -468,7 +468,7 @@
   {
    "name": "Broadcom peer / Oracle skip / MongoDB",
    "rank": 52,
-   "vs_sp": 1.7981,
+   "vs_sp": 1.7939,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -477,7 +477,7 @@
   {
    "name": "Denison Mines",
    "rank": 53,
-   "vs_sp": 1.7929,
+   "vs_sp": 1.7898,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -486,7 +486,7 @@
   {
    "name": "Vertiv",
    "rank": 54,
-   "vs_sp": 1.7671,
+   "vs_sp": 1.7654,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -495,7 +495,7 @@
   {
    "name": "Uranium / Ur-Energy",
    "rank": 55,
-   "vs_sp": 1.7661,
+   "vs_sp": 1.7619,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -504,7 +504,7 @@
   {
    "name": "Cloudflare",
    "rank": 56,
-   "vs_sp": 1.737,
+   "vs_sp": 1.7317,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -513,7 +513,7 @@
   {
    "name": "Meta",
    "rank": 57,
-   "vs_sp": 1.729,
+   "vs_sp": 1.7296,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -522,7 +522,7 @@
   {
    "name": "GRID (Smart Grid)",
    "rank": 58,
-   "vs_sp": 1.6931,
+   "vs_sp": 1.6903,
    "kind": "ETF",
    "pinned": false,
    "top50": false,
@@ -531,7 +531,7 @@
   {
    "name": "Talen Energy",
    "rank": 59,
-   "vs_sp": 1.6899,
+   "vs_sp": 1.6867,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -540,7 +540,7 @@
   {
    "name": "Rambus",
    "rank": 60,
-   "vs_sp": 1.6621,
+   "vs_sp": 1.6625,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -549,7 +549,7 @@
   {
    "name": "Lumentum",
    "rank": 61,
-   "vs_sp": 1.6585,
+   "vs_sp": 1.6554,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -558,34 +558,34 @@
   {
    "name": "IGV (Software)",
    "rank": 62,
-   "vs_sp": 1.6499,
+   "vs_sp": 1.6471,
    "kind": "ETF",
    "pinned": false,
    "top50": false,
    "first_seen": "2026-06-12"
   },
   {
-   "name": "Penguin Solutions",
-   "rank": 63,
-   "vs_sp": 1.649,
-   "kind": "stock",
-   "pinned": false,
-   "top50": false,
-   "first_seen": "2026-10-12"
-  },
-  {
    "name": "Pegatron via Sanmina",
-   "rank": 64,
-   "vs_sp": 1.6469,
+   "rank": 63,
+   "vs_sp": 1.6471,
    "kind": "stock",
    "pinned": false,
    "top50": false,
    "first_seen": "2026-06-29"
   },
   {
+   "name": "Penguin Solutions",
+   "rank": 64,
+   "vs_sp": 1.6462,
+   "kind": "stock",
+   "pinned": false,
+   "top50": false,
+   "first_seen": "2026-10-12"
+  },
+  {
    "name": "Snowflake",
    "rank": 65,
-   "vs_sp": 1.6441,
+   "vs_sp": 1.6422,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -594,7 +594,7 @@
   {
    "name": "ASML peer / Advantest via ADR",
    "rank": 66,
-   "vs_sp": 1.637,
+   "vs_sp": 1.6346,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -603,7 +603,7 @@
   {
    "name": "AppLovin",
    "rank": 67,
-   "vs_sp": 1.5809,
+   "vs_sp": 1.5767,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -612,7 +612,7 @@
   {
    "name": "Lam Research",
    "rank": 68,
-   "vs_sp": 1.5669,
+   "vs_sp": 1.5637,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -621,7 +621,7 @@
   {
    "name": "Shopify",
    "rank": 69,
-   "vs_sp": 1.5628,
+   "vs_sp": 1.5595,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -630,7 +630,7 @@
   {
    "name": "Nova Ltd",
    "rank": 70,
-   "vs_sp": 1.5563,
+   "vs_sp": 1.5537,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -639,7 +639,7 @@
   {
    "name": "Pinterest",
    "rank": 71,
-   "vs_sp": 1.5516,
+   "vs_sp": 1.551,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -648,7 +648,7 @@
   {
    "name": "Microsoft",
    "rank": 72,
-   "vs_sp": 1.5336,
+   "vs_sp": 1.5335,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -657,7 +657,7 @@
   {
    "name": "Amphenol",
    "rank": 73,
-   "vs_sp": 1.5314,
+   "vs_sp": 1.5293,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -666,7 +666,7 @@
   {
    "name": "indie Semiconductor",
    "rank": 74,
-   "vs_sp": 1.5216,
+   "vs_sp": 1.5209,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -675,7 +675,7 @@
   {
    "name": "MP Materials",
    "rank": 75,
-   "vs_sp": 1.5152,
+   "vs_sp": 1.5125,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -684,7 +684,7 @@
   {
    "name": "Arista Networks",
    "rank": 76,
-   "vs_sp": 1.5114,
+   "vs_sp": 1.5102,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -693,7 +693,7 @@
   {
    "name": "Fabrinet",
    "rank": 77,
-   "vs_sp": 1.5037,
+   "vs_sp": 1.5007,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -702,7 +702,7 @@
   {
    "name": "Vertiv peer / Modine skip",
    "rank": 78,
-   "vs_sp": 1.5028,
+   "vs_sp": 1.4985,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -711,7 +711,7 @@
   {
    "name": "QQQ (Nasdaq-100)",
    "rank": 79,
-   "vs_sp": 1.4936,
+   "vs_sp": 1.4917,
    "kind": "ETF",
    "pinned": false,
    "top50": false,
@@ -720,7 +720,7 @@
   {
    "name": "Semtech",
    "rank": 80,
-   "vs_sp": 1.4893,
+   "vs_sp": 1.4862,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -729,7 +729,7 @@
   {
    "name": "Centrus Energy",
    "rank": 81,
-   "vs_sp": 1.4854,
+   "vs_sp": 1.4836,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -738,7 +738,7 @@
   {
    "name": "IonQ",
    "rank": 82,
-   "vs_sp": 1.484,
+   "vs_sp": 1.4804,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -747,16 +747,7 @@
   {
    "name": "ServiceTitan",
    "rank": 83,
-   "vs_sp": 1.4754,
-   "kind": "stock",
-   "pinned": false,
-   "top50": false,
-   "first_seen": "2026-06-12"
-  },
-  {
-   "name": "ServiceNow",
-   "rank": 84,
-   "vs_sp": 1.4659,
+   "vs_sp": 1.4738,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -764,17 +755,26 @@
   },
   {
    "name": "Vertiv peer / Comfort skip",
-   "rank": 85,
-   "vs_sp": 1.4648,
+   "rank": 84,
+   "vs_sp": 1.4634,
    "kind": "stock",
    "pinned": false,
    "top50": false,
    "first_seen": "2026-07-06"
   },
   {
+   "name": "ServiceNow",
+   "rank": 85,
+   "vs_sp": 1.463,
+   "kind": "stock",
+   "pinned": false,
+   "top50": false,
+   "first_seen": "2026-06-12"
+  },
+  {
    "name": "Kulicke and Soffa",
    "rank": 86,
-   "vs_sp": 1.4555,
+   "vs_sp": 1.4531,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -783,7 +783,7 @@
   {
    "name": "GitLab",
    "rank": 87,
-   "vs_sp": 1.4515,
+   "vs_sp": 1.4508,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -792,7 +792,7 @@
   {
    "name": "CrowdStrike",
    "rank": 88,
-   "vs_sp": 1.4514,
+   "vs_sp": 1.4495,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -801,7 +801,7 @@
   {
    "name": "Gitlab",
    "rank": 89,
-   "vs_sp": 1.4496,
+   "vs_sp": 1.4472,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -810,7 +810,7 @@
   {
    "name": "Celestica",
    "rank": 90,
-   "vs_sp": 1.449,
+   "vs_sp": 1.4467,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -819,7 +819,7 @@
   {
    "name": "Coherent",
    "rank": 91,
-   "vs_sp": 1.4379,
+   "vs_sp": 1.4356,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -828,7 +828,7 @@
   {
    "name": "Toast",
    "rank": 92,
-   "vs_sp": 1.4332,
+   "vs_sp": 1.4295,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -837,7 +837,7 @@
   {
    "name": "Datadog",
    "rank": 93,
-   "vs_sp": 1.4308,
+   "vs_sp": 1.4292,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -846,7 +846,7 @@
   {
    "name": "First Solar",
    "rank": 94,
-   "vs_sp": 1.4245,
+   "vs_sp": 1.4238,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -855,7 +855,7 @@
   {
    "name": "SiTime",
    "rank": 95,
-   "vs_sp": 1.4008,
+   "vs_sp": 1.3974,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -864,7 +864,7 @@
   {
    "name": "VGT (Info Tech)",
    "rank": 96,
-   "vs_sp": 1.3983,
+   "vs_sp": 1.3966,
    "kind": "ETF",
    "pinned": false,
    "top50": false,
@@ -873,7 +873,7 @@
   {
    "name": "Nvidia server / Wistron via Sanmina",
    "rank": 97,
-   "vs_sp": 1.3874,
+   "vs_sp": 1.3857,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -882,7 +882,7 @@
   {
    "name": "Vertiv peer / Modine skip / API",
    "rank": 98,
-   "vs_sp": 1.3624,
+   "vs_sp": 1.3601,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -891,7 +891,7 @@
   {
    "name": "Comfort peer / Modine Manufacturing",
    "rank": 99,
-   "vs_sp": 1.3585,
+   "vs_sp": 1.3567,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -900,7 +900,7 @@
   {
    "name": "C3.ai",
    "rank": 100,
-   "vs_sp": 1.353,
+   "vs_sp": 1.3509,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -909,7 +909,7 @@
   {
    "name": "Comfort Systems USA",
    "rank": 101,
-   "vs_sp": 1.3525,
+   "vs_sp": 1.35,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -918,7 +918,7 @@
   {
    "name": "Ambarella",
    "rank": 102,
-   "vs_sp": 1.3501,
+   "vs_sp": 1.3474,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -936,7 +936,7 @@
   {
    "name": "Zscaler",
    "rank": 104,
-   "vs_sp": 1.3356,
+   "vs_sp": 1.3314,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -945,34 +945,34 @@
   {
    "name": "Vertiv peer / AAON",
    "rank": 105,
-   "vs_sp": 1.3321,
+   "vs_sp": 1.3301,
    "kind": "stock",
    "pinned": false,
    "top50": false,
    "first_seen": "2026-07-06"
   },
   {
-   "name": "SentinelOne",
-   "rank": 106,
-   "vs_sp": 1.3266,
-   "kind": "stock",
-   "pinned": false,
-   "top50": false,
-   "first_seen": "2026-06-29"
-  },
-  {
    "name": "Sanmina",
-   "rank": 107,
-   "vs_sp": 1.3263,
+   "rank": 106,
+   "vs_sp": 1.3241,
    "kind": "stock",
    "pinned": false,
    "top50": false,
    "first_seen": "2026-08-31"
   },
   {
+   "name": "SentinelOne",
+   "rank": 107,
+   "vs_sp": 1.3229,
+   "kind": "stock",
+   "pinned": false,
+   "top50": false,
+   "first_seen": "2026-06-29"
+  },
+  {
    "name": "Confluent",
    "rank": 108,
-   "vs_sp": 1.3153,
+   "vs_sp": 1.3126,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -981,7 +981,7 @@
   {
    "name": "Sterling Infrastructure",
    "rank": 109,
-   "vs_sp": 1.3117,
+   "vs_sp": 1.3087,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -990,7 +990,7 @@
   {
    "name": "Coherent peer / Ciena skip / Infinera",
    "rank": 110,
-   "vs_sp": 1.3075,
+   "vs_sp": 1.3036,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -999,7 +999,7 @@
   {
    "name": "Ichor Holdings",
    "rank": 111,
-   "vs_sp": 1.3015,
+   "vs_sp": 1.2987,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1008,7 +1008,7 @@
   {
    "name": "Dynatrace",
    "rank": 112,
-   "vs_sp": 1.2964,
+   "vs_sp": 1.2956,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1017,7 +1017,7 @@
   {
    "name": "Corning",
    "rank": 113,
-   "vs_sp": 1.2943,
+   "vs_sp": 1.2899,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1026,7 +1026,7 @@
   {
    "name": "AvePoint",
    "rank": 114,
-   "vs_sp": 1.2919,
+   "vs_sp": 1.289,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1035,7 +1035,7 @@
   {
    "name": "Onto Innovation",
    "rank": 115,
-   "vs_sp": 1.285,
+   "vs_sp": 1.2818,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1044,7 +1044,7 @@
   {
    "name": "DoorDash",
    "rank": 116,
-   "vs_sp": 1.2804,
+   "vs_sp": 1.2788,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1053,7 +1053,7 @@
   {
    "name": "Impinj",
    "rank": 117,
-   "vs_sp": 1.2589,
+   "vs_sp": 1.2564,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1062,7 +1062,7 @@
   {
    "name": "Teradyne",
    "rank": 118,
-   "vs_sp": 1.2577,
+   "vs_sp": 1.2561,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1071,7 +1071,7 @@
   {
    "name": "Uber Technologies",
    "rank": 119,
-   "vs_sp": 1.2537,
+   "vs_sp": 1.252,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1080,7 +1080,7 @@
   {
    "name": "MACOM Technology",
    "rank": 120,
-   "vs_sp": 1.2534,
+   "vs_sp": 1.2516,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1089,7 +1089,7 @@
   {
    "name": "Monolithic Power Systems",
    "rank": 121,
-   "vs_sp": 1.2508,
+   "vs_sp": 1.2493,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1098,7 +1098,7 @@
   {
    "name": "Navitas Semiconductor",
    "rank": 122,
-   "vs_sp": 1.2499,
+   "vs_sp": 1.2485,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1107,7 +1107,7 @@
   {
    "name": "InterDigital",
    "rank": 123,
-   "vs_sp": 1.239,
+   "vs_sp": 1.2389,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1116,7 +1116,7 @@
   {
    "name": "Braze",
    "rank": 124,
-   "vs_sp": 1.237,
+   "vs_sp": 1.2345,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1125,7 +1125,7 @@
   {
    "name": "Atlassian",
    "rank": 125,
-   "vs_sp": 1.2205,
+   "vs_sp": 1.2183,
    "kind": "stock",
    "pinned": false,
    "top50": false,
@@ -1143,7 +1143,7 @@
   {
    "name": "SCHD (Dividend)",
    "rank": 127,
-   "vs_sp": 0.9365,
+   "vs_sp": 0.938,
    "kind": "ETF",
    "pinned": true,
    "top50": false,
