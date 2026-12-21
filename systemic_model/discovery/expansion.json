@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-21",
   "source": "Claude (claude-opus-4-8) + Polygon",
   "companies": {
     "Taiwan Semiconductor": {
@@ -666,24 +666,6 @@
       "theme": "Data-center site construction",
       "group": "AI-infra",
       "role": "Provides site development and foundation/earthwork services for large data-center builds via its E-Infrastructure segment; benefits from the hyperscaler buildout but earnings are project-cyclical and tied to discretionary capex, with a fragmented competitive field limiting moat.",
-      "ticker": ""
-    },
-    "Silicon Laboratories": {
-      "growth": 0.18,
-      "rev_bn": 0.79,
-      "tam_bn": 15.0,
-      "tam_cagr": 0.12,
-      "fwd_pe": 65.0,
-      "beta": 1.5,
-      "quality": 0.55,
-      "earn_quality": 0.5,
-      "dominance": 0.4,
-      "capex_elastic": 0.55,
-      "permanence": 0.5,
-      "kind": "stock",
-      "theme": "IoT edge wireless silicon",
-      "group": "AI-infra",
-      "role": "Fabless supplier of wireless connectivity SoCs (Bluetooth, Zigbee, Wi-Fi, Thread) for IoT edge devices; a credible niche player in a growing but competitive and cyclical market, recovering from an inventory-driven downturn, hence mid-tier quality and elevated valuation on depressed near-term earning",
       "ticker": ""
     },
     "SkyWater Technology": {
@@ -2124,6 +2106,24 @@
       "theme": "Data center connectors/interconnect",
       "group": "AI-infra",
       "role": "Amphenol is a diversified interconnect and sensor maker whose high-speed cable and connector products ride the AI data-center buildout; durable franchise but partly cyclical capex exposure places it as quality AI-infra with moderate drawdown resilience.",
+      "ticker": ""
+    },
+    "Powell Industries": {
+      "growth": 0.15,
+      "rev_bn": 1.1,
+      "tam_bn": 60.0,
+      "tam_cagr": 0.1,
+      "fwd_pe": 18.0,
+      "beta": 1.4,
+      "quality": 0.7,
+      "earn_quality": 0.55,
+      "dominance": 0.4,
+      "capex_elastic": 0.5,
+      "permanence": 0.45,
+      "kind": "stock",
+      "theme": "Electrical infrastructure for datacenter",
+      "group": "AI-infra",
+      "role": "Powell builds custom switchgear and electrical distribution systems for utilities, oil & gas, and increasingly data centers; it rides AI power-buildout demand but remains a cyclical project-based engineering firm with order-book sensitivity to capex cycles.",
       "ticker": ""
     }
   }
