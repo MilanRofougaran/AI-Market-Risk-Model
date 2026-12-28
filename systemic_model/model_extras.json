@@ -2115,22 +2115,6 @@
    "solvency_hazard": 0.0252
   },
   "Guidewire Software": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.5727357450092765,
-     "TAM": 0.614090909090909,
-     "moat-.15": 0.5727357450092765,
-     "margin": 0.6177357450092764,
-     "rate+input": 0.5727357450092765
-    },
-    "worst": 0.6177357450092764,
-    "tier": "3  gated / fragile"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "Navitas Semiconductor": {
@@ -2514,22 +2498,6 @@
    "solvency_hazard": 0.0252
   },
   "Procore Technologies": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.5892283097854526,
-     "TAM": 0.6133333333333333,
-     "moat-.15": 0.5892283097854526,
-     "margin": 0.6342283097854526,
-     "rate+input": 0.5892283097854526
-    },
-    "worst": 0.6342283097854526,
-    "tier": "3  gated / fragile"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "Credo peer / Lumentum skip / Coherent": {
@@ -2894,22 +2862,6 @@
    "solvency_hazard": 0.0252
   },
   "Aehr Test Systems": {
-   "tier_panel": {
-    "fragility": {
-     "base": 0.48064777696793004,
-     "TAM": 0.4960714285714286,
-     "moat-.15": 0.48064777696793004,
-     "margin": 0.52564777696793,
-     "rate+input": 0.48064777696793004
-    },
-    "worst": 0.52564777696793,
-    "tier": "3  gated / fragile"
-   },
-   "confidence": {
-    "pnever": "Medium",
-    "option": "Low",
-    "anchor": "Low"
-   },
    "solvency_hazard": 0.0252
   },
   "ACM Research": {
@@ -2967,6 +2919,204 @@
     "option": "Low",
     "anchor": "Low"
    },
+   "solvency_hazard": 0.0252
+  },
+  "Nextracker": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.2684781887755102,
+     "TAM": 0.271875,
+     "moat-.15": 0.2684781887755102,
+     "margin": 0.3134781887755102,
+     "rate+input": 0.2684781887755102
+    },
+    "worst": 0.3134781887755102,
+    "tier": "2  ownable, watch"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "GE Vernova": {
+   "solvency_hazard": 0.0252
+  },
+  "Constellation Energy": {
+   "solvency_hazard": 0.0252
+  },
+  "Vistra": {
+   "solvency_hazard": 0.0252
+  },
+  "Eaton": {
+   "solvency_hazard": 0.0252
+  },
+  "Quanta Services": {
+   "solvency_hazard": 0.0252
+  },
+  "nVent Electric": {
+   "solvency_hazard": 0.0252
+  },
+  "Schneider Electric": {
+   "solvency_hazard": 0.0252
+  },
+  "Generac Holdings": {
+   "solvency_hazard": 0.0252
+  },
+  "Oklo": {
+   "solvency_hazard": 0.0252
+  },
+  "Entergy": {
+   "solvency_hazard": 0.0252
+  },
+  "Dominion Energy": {
+   "solvency_hazard": 0.0252
+  },
+  "NRG Energy": {
+   "solvency_hazard": 0.0252
+  },
+  "Equinix": {
+   "solvency_hazard": 0.0252
+  },
+  "Digital Realty Trust": {
+   "solvency_hazard": 0.0252
+  },
+  "Iron Mountain": {
+   "solvency_hazard": 0.0252
+  },
+  "Microchip Technology": {
+   "solvency_hazard": 0.0252
+  },
+  "NXP Semiconductors": {
+   "solvency_hazard": 0.0252
+  },
+  "Analog Devices": {
+   "solvency_hazard": 0.0252
+  },
+  "ON Semiconductor": {
+   "solvency_hazard": 0.0252
+  },
+  "Lattice Semiconductor": {
+   "solvency_hazard": 0.0252
+  },
+  "KLA Corporation": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.3947476311953353,
+     "TAM": 0.41507142857142854,
+     "moat-.15": 0.3947476311953353,
+     "margin": 0.4397476311953352,
+     "rate+input": 0.3947476311953353
+    },
+    "worst": 0.4397476311953352,
+    "tier": "3  gated / fragile"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "Entegris": {
+   "solvency_hazard": 0.0252
+  },
+  "Cabot Microelectronics / CMC": {
+   "solvency_hazard": 0.0252
+  },
+  "MKS Instruments": {
+   "solvency_hazard": 0.0252
+  },
+  "Advanced Energy Industries": {
+   "solvency_hazard": 0.0252
+  },
+  "Axcelis Technologies": {
+   "solvency_hazard": 0.0252
+  },
+  "FormFactor": {
+   "solvency_hazard": 0.0252
+  },
+  "Photronics": {
+   "solvency_hazard": 0.0252
+  },
+  "Cohu": {
+   "solvency_hazard": 0.0252
+  },
+  "Allegro MicroSystems": {
+   "solvency_hazard": 0.0252
+  },
+  "Power Integrations": {
+   "solvency_hazard": 0.0252
+  },
+  "Diodes Incorporated": {
+   "solvency_hazard": 0.0252
+  },
+  "Silicon Laboratories": {
+   "solvency_hazard": 0.0252
+  },
+  "Qorvo": {
+   "solvency_hazard": 0.0252
+  },
+  "Skyworks Solutions": {
+   "solvency_hazard": 0.0252
+  },
+  "Cirrus Logic": {
+   "solvency_hazard": 0.0252
+  },
+  "Wix.com": {
+   "solvency_hazard": 0.0252
+  },
+  "Twilio": {
+   "solvency_hazard": 0.0252
+  },
+  "Palo Alto Networks": {
+   "solvency_hazard": 0.0252
+  },
+  "Fortinet": {
+   "solvency_hazard": 0.0252
+  },
+  "Okta": {
+   "solvency_hazard": 0.0252
+  },
+  "Salesforce": {
+   "solvency_hazard": 0.0252
+  },
+  "Workday": {
+   "tier_panel": {
+    "fragility": {
+     "base": 0.3695283724918539,
+     "TAM": 0.3970714285714285,
+     "moat-.15": 0.3695283724918539,
+     "margin": 0.4145283724918539,
+     "rate+input": 0.3695283724918539
+    },
+    "worst": 0.4145283724918539,
+    "tier": "3  gated / fragile"
+   },
+   "confidence": {
+    "pnever": "Medium",
+    "option": "Low",
+    "anchor": "Low"
+   },
+   "solvency_hazard": 0.0252
+  },
+  "Pure Storage": {
+   "solvency_hazard": 0.0252
+  },
+  "Arlo Technologies": {
+   "solvency_hazard": 0.0252
+  },
+  "Super League Gaming skip / Pegasystems": {
+   "solvency_hazard": 0.0252
+  },
+  "UiPath": {
+   "solvency_hazard": 0.0252
+  },
+  "BigBear.ai": {
+   "solvency_hazard": 0.0252
+  },
+  "Lumen Technologies": {
    "solvency_hazard": 0.0252
   },
   "ARKK (ARK Innovation)": {

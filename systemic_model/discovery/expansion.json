@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-28",
   "source": "Claude (claude-opus-4-8) + Polygon",
   "companies": {
     "Taiwan Semiconductor": {
@@ -1316,24 +1316,6 @@
       "role": "MongoDB provides a document-oriented database platform (Atlas) increasingly positioned for AI/vector workloads; recurring consumption-based revenue and a sticky developer base support durability, but it competes in a fragmented database market against hyperscaler-native offerings, limiting dominance",
       "ticker": ""
     },
-    "Guidewire Software": {
-      "growth": 0.18,
-      "rev_bn": 1.48,
-      "tam_bn": 30.0,
-      "tam_cagr": 0.11,
-      "fwd_pe": 110.0,
-      "beta": 1.25,
-      "quality": 0.72,
-      "earn_quality": 0.7,
-      "dominance": 0.62,
-      "capex_elastic": 0.78,
-      "permanence": 0.4,
-      "kind": "stock",
-      "theme": "Insurance AI cloud platform",
-      "group": "AI-platform",
-      "role": "Dominant P&C insurance core-system vendor transitioning to a recurring cloud platform with AI-augmented underwriting/claims tooling; sits in AI-platform with solid moat and sticky, non-discretionary spend, tempered by modest reported YoY growth and rich valuation.",
-      "ticker": ""
-    },
     "Navitas Semiconductor": {
       "growth": 0.2,
       "rev_bn": 0.09,
@@ -1694,24 +1676,6 @@
       "role": "Mechanical/electrical contractor benefiting from data center buildout demand for cooling systems; cyclical construction exposure and fragmented market cap its moat, but strong current backlog anchors near-term demand.",
       "ticker": ""
     },
-    "Procore Technologies": {
-      "growth": 0.18,
-      "rev_bn": 1.25,
-      "tam_bn": 13.0,
-      "tam_cagr": 0.12,
-      "fwd_pe": 75.0,
-      "beta": 1.5,
-      "quality": 0.6,
-      "earn_quality": 0.6,
-      "dominance": 0.45,
-      "capex_elastic": 0.55,
-      "permanence": 0.5,
-      "kind": "stock",
-      "theme": "AI construction management software",
-      "group": "disruptive",
-      "role": "Cloud-based construction management SaaS adding AI features; recurring subscription revenue gives durability but exposure to cyclical construction capex and competition limits moat and keeps it in the disruptive bucket.",
-      "ticker": ""
-    },
     "Credo peer / Lumentum skip / Coherent": {
       "growth": 0.14,
       "rev_bn": 8.8,
@@ -2054,24 +2018,6 @@
       "role": "Nutanix sells subscription-based hyperconverged infrastructure and hybrid-cloud management software with strong recurring ARR, giving it durable but competitive positioning against VMware and hyperscalers, hence a quality mid-cap profile.",
       "ticker": ""
     },
-    "Aehr Test Systems": {
-      "growth": 0.15,
-      "rev_bn": 0.06,
-      "tam_bn": 1.2,
-      "tam_cagr": 0.12,
-      "fwd_pe": 28.0,
-      "beta": 2.1,
-      "quality": 0.55,
-      "earn_quality": 0.45,
-      "dominance": 0.5,
-      "capex_elastic": 0.3,
-      "permanence": 0.55,
-      "kind": "stock",
-      "theme": "Semiconductor burn-in test systems",
-      "group": "AI-infra",
-      "role": "Aehr makes wafer-level burn-in and test systems historically tied to silicon carbide EV demand, now pivoting toward AI processor burn-in; small, cyclical, customer-concentrated revenue makes it a volatile niche play on semiconductor capex.",
-      "ticker": ""
-    },
     "ACM Research": {
       "growth": 0.25,
       "rev_bn": 0.85,
@@ -2125,6 +2071,60 @@
       "group": "AI-infra",
       "role": "Powell builds custom switchgear and electrical distribution systems for utilities, oil & gas, and increasingly data centers; it rides AI power-buildout demand but remains a cyclical project-based engineering firm with order-book sensitivity to capex cycles.",
       "ticker": ""
+    },
+    "Nextracker": {
+      "growth": 0.15,
+      "rev_bn": 3.1,
+      "tam_bn": 30.0,
+      "tam_cagr": 0.12,
+      "fwd_pe": 16.0,
+      "beta": 1.55,
+      "quality": 0.6,
+      "earn_quality": 0.55,
+      "dominance": 0.55,
+      "capex_elastic": 0.4,
+      "permanence": 0.5,
+      "kind": "stock",
+      "theme": "Utility-scale solar trackers",
+      "group": "AI-infra",
+      "role": "Leading maker of utility-scale solar tracker systems benefiting from rising power demand including data centers, but earnings remain tied to cyclical project capex, policy incentives, and commodity costs rather than a durable AI moat.",
+      "ticker": ""
+    },
+    "KLA Corporation": {
+      "growth": 0.15,
+      "rev_bn": 11.5,
+      "tam_bn": 25.0,
+      "tam_cagr": 0.1,
+      "fwd_pe": 28.0,
+      "beta": 1.3,
+      "quality": 0.85,
+      "earn_quality": 0.72,
+      "dominance": 0.9,
+      "capex_elastic": 0.45,
+      "permanence": 0.33,
+      "kind": "stock",
+      "theme": "Semiconductor process control",
+      "group": "AI-infra",
+      "role": "KLA dominates semiconductor process control and inspection/metrology equipment with ~55% share, making it a durable AI-infra beneficiary of leading-edge fab investment, but its revenue remains tied to cyclical WFE capex spending.",
+      "ticker": ""
+    },
+    "Workday": {
+      "growth": 0.14,
+      "rev_bn": 8.8,
+      "tam_bn": 170.0,
+      "tam_cagr": 0.12,
+      "fwd_pe": 28.0,
+      "beta": 1.25,
+      "quality": 0.82,
+      "earn_quality": 0.78,
+      "dominance": 0.6,
+      "capex_elastic": 0.78,
+      "permanence": 0.38,
+      "kind": "stock",
+      "theme": "AI enterprise HR/finance SaaS",
+      "group": "AI-platform",
+      "role": "Workday is a leading cloud provider of HCM and financial management software embedding AI/ML into enterprise workflows; sticky recurring subscriptions and high switching costs give durable but decelerating growth, placing it as a quality mid-cap AI-platform name.",
+      "ticker": "WDAY"
     }
   }
 }
